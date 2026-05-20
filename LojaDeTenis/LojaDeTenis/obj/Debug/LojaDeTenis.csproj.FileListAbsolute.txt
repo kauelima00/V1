@@ -1,0 +1,8 @@
+C:\Users\klima\source\repos\LojaDeTenis\LojaDeTenis\bin\Debug\LojaDeTenis.exe.config
+C:\Users\klima\source\repos\LojaDeTenis\LojaDeTenis\bin\Debug\LojaDeTenis.exe
+C:\Users\klima\source\repos\LojaDeTenis\LojaDeTenis\bin\Debug\LojaDeTenis.pdb
+C:\Users\klima\source\repos\LojaDeTenis\LojaDeTenis\obj\Debug\LojaDeTenis.csproj.AssemblyReference.cache
+C:\Users\klima\source\repos\LojaDeTenis\LojaDeTenis\obj\Debug\LojaDeTenis.csproj.CoreCompileInputs.cache
+C:\Users\klima\source\repos\LojaDeTenis\LojaDeTenis\obj\Debug\LojaDeTenis.exe
+C:\Users\klima\source\repos\LojaDeTenis\LojaDeTenis\obj\Debug\LojaDeTenis.pdb
+C:\Users\klima\source\repos\LojaDeTenis\LojaDeTenis\obj\Debug\LojaDeTenis.exe.config
