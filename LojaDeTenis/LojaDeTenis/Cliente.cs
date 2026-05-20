@@ -77,10 +77,10 @@ namespace LojaDeTenis
         {
             Console.WriteLine("");
             Console.WriteLine("======CLIENTE======");
-            Console.WriteLine($"Nome:     {Nome}");
-            Console.WriteLine($"CPF:      {CPF}");
-            Console.WriteLine($"Email:    {Email}");
-            Console.WriteLine($"Telefone: {Telefone}");
+            Console.WriteLine("Nome:     {0}",Nome);
+            Console.WriteLine("CPF:      {0}",CPF);
+            Console.WriteLine("Email:    {0}",Email);
+            Console.WriteLine("Telefone: {0}",Telefone);
             Console.WriteLine("===================");
             Console.WriteLine("");
         }

@@ -94,15 +94,15 @@ namespace LojaDeTenis
         {
             Console.WriteLine("");
             Console.WriteLine("======TENIS======");
-            Console.WriteLine($"Código:         {Codigo}");
-            Console.WriteLine($"Nome:           {Nome}");
-            Console.WriteLine($"Marca:          {Marca}");
-            Console.WriteLine($"Preço:          {Preco:C}");
-            Console.WriteLine($"Estoque:        {Estoque} unidades");
-            Console.WriteLine($"Numeração:      {Numeracao}");
-            Console.WriteLine($"Cor:            {Cor}");
-            Console.WriteLine($"Material:       {Material}");
-            Console.WriteLine($"Tipo Esportivo: {(TipoEsportivo ? "Sim" : "Não")}");
+            Console.WriteLine("Código:    {0}",Codigo);
+            Console.WriteLine("Nome:      {0}",Nome);
+            Console.WriteLine("Marca:     {0}",Marca);
+            Console.WriteLine("Preço:     {0}",Preco);
+            Console.WriteLine("Estoque:   {0} un",Estoque);
+            Console.WriteLine("Numeração: {0}",Numeracao);
+            Console.WriteLine("Cor:       {0}",Cor);
+            Console.WriteLine("Material:  {0}",Material);
+            Console.WriteLine("Tipo Esportivo:{0} ",TipoEsportivo);
             Console.WriteLine("=================");
             Console.WriteLine("");
         }

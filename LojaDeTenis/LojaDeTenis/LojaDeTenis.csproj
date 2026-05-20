@@ -45,7 +45,6 @@
   <ItemGroup>
     <Compile Include="Cliente.cs" />
     <Compile Include="Clienteinfo.cs" />
-    <Compile Include="Loja.cs" />
     <Compile Include="Pedido.cs" />
     <Compile Include="Produtos.cs" />
     <Compile Include="Program.cs" />
